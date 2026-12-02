@@ -160,7 +160,3 @@ Coursework & Daily Coding Challenge by UPES (University of Petroleum and Energy 
 | Day 94 | 15-11-26 | Q144 | Write a function that accepts a structure as parameter and prints its members. | [struct as function argument.c](./struct%20as%20function%20argument.c) |
 | Day 95 | 16-11-26 | Q145 | Return a structure containing top student's details from a function. | [return struct from function.c](./return%20struct%20from%20function.c) |
 | Day 96 | 17-11-26 | Q146 | Create Employee structure with nested Date structure for joining date and pri... | [nested struct employee date.c](./nested%20struct%20employee%20date.c) |
-| Day 97 | 18-11-26 | Q147 | Store employee data in a binary file using fwrite() and read using fread(). | [binary file struct.c](./binary%20file%20struct.c) |
-| Day 98 | 19-11-26 | Q148 | Take two structs as input and check if they are identical. | [compare two structs.c](./compare%20two%20structs.c) |
-| Day 99 | 20-11-26 | Q149 | Use malloc() to allocate structure memory dynamically and print details. | [dynamic struct malloc.c](./dynamic%20struct%20malloc.c) |
-| Day 100 | 21-11-26 | Q150 | Use pointer to struct to modify and display data using -> operator. | [pointer to struct arrow.c](./pointer%20to%20struct%20arrow.c) |
